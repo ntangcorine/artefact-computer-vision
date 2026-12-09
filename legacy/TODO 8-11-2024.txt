@@ -1,0 +1,5 @@
+TODO
+Imprimer une page avec des marqueurs aruco
+calcul de distance
+- Calibrer la camera, gérer les distortion afin d'avoir des distances plutôt bonnes
+- Choix de la mesure de distance à considerer
